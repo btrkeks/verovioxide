@@ -25,10 +25,10 @@ cargo add verovioxide-sys
 
 ## Pinned source
 
-This branch downloads native commit `77aa7692d1b136ea921f7a77f85138c88055a963`
+This branch downloads native commit `5ce71a56655944fd2ffaafcd6ffd502d92eed201`
 from `btrkeks/verovio`. Before extraction or library cache lookup, it verifies
 the archive SHA256
-`bddcbe8c389c60a39c845e66ded23a599a164862d313014fed47ba736585c189`.
+`96e54cb3e03afb14ee861dad3d23e7a2163467390f91c88f8eb3e6d85b699822`.
 The verified archive is cached for offline reuse. Extraction is refreshed on
 each build-script run. There is no upstream or prebuilt fallback.
 

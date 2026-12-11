@@ -30,9 +30,9 @@ mod build_acquire;
 mod build_source;
 
 const VEROVIO_VERSION: &str = "6.4.1";
-const PINNED_VEROVIO_REVISION: &str = "77aa7692d1b136ea921f7a77f85138c88055a963";
+const PINNED_VEROVIO_REVISION: &str = "5ce71a56655944fd2ffaafcd6ffd502d92eed201";
 const PINNED_VEROVIO_ARCHIVE_SHA256: &str =
-    "bddcbe8c389c60a39c845e66ded23a599a164862d313014fed47ba736585c189";
+    "96e54cb3e03afb14ee861dad3d23e7a2163467390f91c88f8eb3e6d85b699822";
 
 /// Returns the path to the Verovio cache directory.
 ///
